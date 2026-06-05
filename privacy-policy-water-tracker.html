@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Manjari मंजरी</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        :root {
+            --bg: #fdf8f2;
+            --bg2: #f7f0e6;
+            --ink: #2c1a0e;
+            --ink-mid: #5a3e2b;
+            --ink-muted: #8a6a52;
+            --rose: #c0634e;
+            --rose-soft: #f4e0db;
+            --gold: #b88a4a;
+            --gold-soft: #f5edd8;
+            --green: #5a7a52;
+            --green-soft: #e8f0e6;
+            --rule: #e4d5c5;
+            --white: #fffefb;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--ink);
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* ── HEADER ── */
+        .site-header {
+            background: var(--ink);
+            padding: 0 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .site-header::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M30 0C13.4 0 0 13.4 0 30s13.4 30 30 30 30-13.4 30-30S46.6 0 30 0zm0 54C16.7 54 6 43.3 6 30S16.7 6 30 6s24 10.7 24 24-10.7 24-24 24z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") repeat;
+            pointer-events: none;
+        }
+
+        .header-inner {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.4rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            position: relative;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--rose);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: -0.5px;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            gap: 1px;
+        }
+
+        .logo-name {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 0.5px;
+            line-height: 1;
+        }
+
+        .logo-deva {
+            font-size: 0.72rem;
+            color: #c8a882;
+            letter-spacing: 1px;
+        }
+
+        .header-badge {
+            font-size: 0.68rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #c8a882;
+            border: 1px solid rgba(200, 168, 130, 0.3);
+            padding: 4px 14px;
+            border-radius: 20px;
+        }
+
+        /* ── HERO ── */
+        .hero {
+            background: var(--ink);
+            padding: 5rem 2rem 4rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--rose), var(--gold), var(--green));
+        }
+
+        .hero-blossoms {
+            position: absolute;
+            top: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 1.5rem;
+            opacity: 0.15;
+            letter-spacing: 8px;
+            white-space: nowrap;
+            pointer-events: none;
+        }
+
+        .hero-eyebrow {
+            font-size: 0.68rem;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--rose);
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .hero h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 0.3rem;
+            letter-spacing: -0.5px;
+            line-height: 1.1;
+        }
+
+        .hero-tagline {
+            font-style: italic;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1rem;
+            color: #c8a882;
+            margin-bottom: 1.75rem;
+        }
+
+        .meta-row {
+            display: inline-flex;
+            gap: 0;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .meta-item {
+            padding: 0.65rem 1.5rem;
+            text-align: center;
+            border-right: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .meta-item:last-child {
+            border-right: none;
+        }
+
+        .meta-item strong {
+            display: block;
+            color: #fff;
+            font-size: 0.82rem;
+            font-weight: 600;
+        }
+
+        .meta-item span {
+            font-size: 0.68rem;
+            color: #8a6a52;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        /* ── LAYOUT ── */
+        .page-body {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3.5rem 2rem 6rem;
+            display: grid;
+            grid-template-columns: 210px 1fr;
+            gap: 3.5rem;
+            align-items: start;
+        }
+
+        /* ── SIDEBAR ── */
+        .toc-sidebar {
+            position: sticky;
+            top: 2rem;
+        }
+
+        .toc-label {
+            font-size: 0.65rem;
+            font-weight: 600;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+            margin-bottom: 1rem;
+            padding-bottom: 0.6rem;
+            border-bottom: 2px solid var(--rose);
+        }
+
+        .toc-list {
+            list-style: none;
+        }
+
+        .toc-list li {
+            margin-bottom: 0.1rem;
+        }
+
+        .toc-list a {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.8rem;
+            color: var(--ink-muted);
+            text-decoration: none;
+            padding: 5px 8px;
+            border-radius: 5px;
+            transition: background 0.15s, color 0.15s;
+            border-left: 2px solid transparent;
+        }
+
+        .toc-list a:hover {
+            background: var(--rose-soft);
+            color: var(--rose);
+            border-left-color: var(--rose);
+        }
+
+        .toc-num {
+            font-size: 0.65rem;
+            font-weight: 700;
+            color: var(--rose);
+            min-width: 18px;
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        /* ── CONTENT ── */
+        .content section {
+            margin-bottom: 2.75rem;
+            padding-bottom: 2.75rem;
+            border-bottom: 1px solid var(--rule);
+        }
+
+        .content section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 1.2rem;
+        }
+
+        .section-num {
+            width: 32px;
+            height: 32px;
+            background: var(--ink);
+            color: #fff;
+            font-size: 0.7rem;
+            font-weight: 600;
+            border-radius: 7px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            letter-spacing: 0.5px;
+        }
+
+        .content h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--ink);
+            letter-spacing: -0.2px;
+        }
+
+        .content p {
+            color: #4a3525;
+            margin-bottom: 0.9rem;
+            font-size: 0.92rem;
+        }
+
+        .content ul {
+            padding-left: 0;
+            list-style: none;
+            margin-bottom: 0.9rem;
+        }
+
+        .content ul li {
+            font-size: 0.92rem;
+            color: #4a3525;
+            padding: 5px 0 5px 1.6rem;
+            position: relative;
+            border-bottom: 1px solid #ede3d6;
+        }
+
+        .content ul li:last-child {
+            border-bottom: none;
+        }
+
+        .content ul li::before {
+            content: '✿';
+            position: absolute;
+            left: 0;
+            top: 5px;
+            font-size: 0.65rem;
+            color: var(--rose);
+        }
+
+        .info-box {
+            background: var(--gold-soft);
+            border-left: 3px solid var(--gold);
+            border-radius: 0 8px 8px 0;
+            padding: 0.9rem 1.15rem;
+            margin: 1rem 0;
+            font-size: 0.88rem;
+            color: #5a3e1a;
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+        }
+
+        .info-box.green {
+            background: var(--green-soft);
+            border-left-color: var(--green);
+            color: #2a3a25;
+        }
+
+        .info-box.rose {
+            background: var(--rose-soft);
+            border-left-color: var(--rose);
+            color: #5a1a15;
+        }
+
+        .info-box-icon {
+            font-size: 1rem;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+
+        /* Permission table */
+        .perm-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+            font-size: 0.88rem;
+        }
+
+        .perm-table th {
+            background: var(--ink);
+            color: #fff;
+            padding: 9px 14px;
+            text-align: left;
+            font-weight: 500;
+            font-size: 0.75rem;
+            letter-spacing: 0.5px;
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        .perm-table th:first-child {
+            border-radius: 6px 0 0 0;
+        }
+
+        .perm-table th:last-child {
+            border-radius: 0 6px 0 0;
+        }
+
+        .perm-table td {
+            padding: 9px 14px;
+            border-bottom: 1px solid var(--rule);
+            color: #4a3525;
+            vertical-align: top;
+        }
+
+        .perm-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .perm-table tr:nth-child(even) td {
+            background: var(--bg2);
+        }
+
+        .perm-name {
+            font-weight: 600;
+            color: var(--ink);
+            font-size: 0.8rem;
+            font-family: monospace;
+            background: #ede3d6;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        /* Contact card */
+        .contact-card {
+            background: var(--ink);
+            border-radius: 12px;
+            padding: 1.75rem 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.25rem;
+            margin-top: 1rem;
+        }
+
+        .contact-item {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .contact-label {
+            font-size: 0.65rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rose);
+        }
+
+        .contact-value {
+            font-size: 0.88rem;
+            color: #c8a882;
+        }
+
+        .contact-value a {
+            color: #f0c898;
+            text-decoration: none;
+            border-bottom: 1px solid rgba(240, 200, 152, 0.3);
+        }
+
+        /* Footer */
+        .page-footer {
+            background: var(--ink);
+            padding: 2.5rem 2rem;
+            text-align: center;
+        }
+
+        .footer-inner {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .footer-inner p {
+            font-size: 0.78rem;
+            color: #4a3525;
+            line-height: 1.7;
+        }
+
+        .footer-inner strong {
+            color: #c8a882;
+        }
+
+        .footer-blossom {
+            font-size: 1.2rem;
+            color: #3a2a18;
+            letter-spacing: 6px;
+            display: block;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 640px) {
+            .page-body {
+                grid-template-columns: 1fr;
+            }
+
+            .toc-sidebar {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .meta-row {
+                flex-direction: column;
+            }
+
+            .contact-card {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="#">
+                <div class="logo-icon">म</div>
+                <div class="logo-text">
+                    <span class="logo-name">Manjari</span>
+                    <span class="logo-deva">मंजरी — A garden of stories</span>
+                </div>
+            </a>
+            <span class="header-badge">Legal Document</span>
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="hero-blossoms">✿ ✾ ❀ ✿ ✾ ❀ ✿ ✾ ❀ ✿ ✾ ❀ ✿</div>
+        <p class="hero-eyebrow">Legal &amp; Compliance</p>
+        <h1>Privacy Policy</h1>
+        <p class="hero-tagline">"A garden of stories and notes."</p>
+        <div class="meta-row">
+            <div class="meta-item"><strong>June 5, 2026</strong><span>Effective Date</span></div>
+            <div class="meta-item"><strong>June 5, 2026</strong><span>Last Updated</span></div>
+            <div class="meta-item"><strong>Version 1.0</strong><span>Document Version</span></div>
+        </div>
+    </div>
+
+    <div class="page-body">
+
+        <aside class="toc-sidebar">
+            <div class="toc-label">Contents</div>
+            <ul class="toc-list">
+                <li><a href="#overview"><span class="toc-num">01</span>Overview</a></li>
+                <li><a href="#info"><span class="toc-num">02</span>Information We Collect</a></li>
+                <li><a href="#use"><span class="toc-num">03</span>How We Use Your Data</a></li>
+                <li><a href="#storage"><span class="toc-num">04</span>Data Storage</a></li>
+                <li><a href="#sharing"><span class="toc-num">05</span>Sharing of Information</a></li>
+                <li><a href="#permissions"><span class="toc-num">06</span>App Permissions</a></li>
+                <li><a href="#ugc"><span class="toc-num">07</span>User-Generated Content</a></li>
+                <li><a href="#children"><span class="toc-num">08</span>Children's Privacy</a></li>
+                <li><a href="#rights"><span class="toc-num">09</span>Your Rights</a></li>
+                <li><a href="#changes"><span class="toc-num">10</span>Policy Changes</a></li>
+                <li><a href="#contact"><span class="toc-num">11</span>Contact Us</a></li>
+            </ul>
+        </aside>
+
+        <main class="content">
+
+            <section id="overview">
+                <div class="section-header">
+                    <div class="section-num">01</div>
+                    <h2>Overview</h2>
+                </div>
+                <p>Manjari (मंजरी) — "a garden of stories and notes" — is a social storytelling platform for Android,
+                    developed by NeoYaan Technology. The app allows users to read stories shared by others, publish
+                    their own stories across different genres, and engage with the community through likes, comments,
+                    and shares.</p>
+                <p>This Privacy Policy describes what personal information we collect, how we use it, and your rights as
+                    a user of the Manjari platform.</p>
+                <p>By downloading and using Manjari, you agree to the practices described in this Privacy Policy. If you
+                    do not agree, please discontinue use of the application.</p>
+                <div class="info-box">
+                    <span class="info-box-icon">🌸</span>
+                    <span>Manjari is designed with respect for your privacy. We do not sell your personal information to
+                        third parties under any circumstances.</span>
+                </div>
+            </section>
+
+            <section id="info">
+                <div class="section-header">
+                    <div class="section-num">02</div>
+                    <h2>Information We Collect</h2>
+                </div>
+                <p><strong>Account &amp; Profile Information:</strong></p>
+                <ul>
+                    <li>Display name and username chosen at registration</li>
+                    <li>Email address used to create or sign in to your account</li>
+                    <li>Profile photo (if you choose to upload one)</li>
+                    <li>Bio or short profile description (if provided)</li>
+                </ul>
+                <p><strong>Content you create and share:</strong></p>
+                <ul>
+                    <li>Stories, posts, and written content you publish on the platform</li>
+                    <li>Genre tags and categorization you assign to your stories</li>
+                    <li>Comments you write on other users' stories</li>
+                    <li>Likes and reactions you give to stories and comments</li>
+                    <li>Stories or posts you share within or outside the app</li>
+                </ul>
+                <p><strong>Automatically collected data:</strong></p>
+                <ul>
+                    <li>Device model and Android OS version (for compatibility)</li>
+                    <li>Anonymous crash reports and error logs via Firebase</li>
+                    <li>General usage statistics (features accessed, session duration)</li>
+                </ul>
+                <div class="info-box green">
+                    <span class="info-box-icon">🌿</span>
+                    <span>We never collect your contacts, SMS messages, call logs, precise location, or any data
+                        unrelated to your use of the Manjari platform.</span>
+                </div>
+            </section>
+
+            <section id="use">
+                <div class="section-header">
+                    <div class="section-num">03</div>
+                    <h2>How We Use Your Data</h2>
+                </div>
+                <p>The information we collect is used solely for the following purposes:</p>
+                <ul>
+                    <li>Creating and managing your Manjari account and profile</li>
+                    <li>Displaying your published stories to readers on the platform</li>
+                    <li>Enabling community features such as comments, likes, and shares on stories</li>
+                    <li>Showing you stories from genres and authors you follow or engage with</li>
+                    <li>Sending you notifications (new comments, likes, or replies) at your preference</li>
+                    <li>Syncing your account data and content securely via Firebase across sessions and devices</li>
+                    <li>Diagnosing technical issues and improving platform stability</li>
+                    <li>Responding to support requests you initiate</li>
+                </ul>
+                <p>We do not use your data for targeted advertising, behavioral profiling, or any commercial purpose
+                    beyond operating the Manjari platform.</p>
+            </section>
+
+            <section id="storage">
+                <div class="section-header">
+                    <div class="section-num">04</div>
+                    <h2>Data Storage</h2>
+                </div>
+                <p>Your account information, stories, comments, and engagement data are stored using Firebase (Google
+                    LLC), a secure cloud platform. All data is transmitted and stored using industry-standard encryption
+                    (TLS/SSL). Firebase infrastructure is compliant with major international data protection standards.
+                </p>
+                <p>Anonymous, non-identifiable crash and usage data may also be transmitted to Firebase Crashlytics to
+                    help us improve app stability and performance.</p>
+                <div class="info-box">
+                    <span class="info-box-icon">🔒</span>
+                    <span>Uninstalling Manjari will remove locally cached data from your device. Your cloud-stored
+                        account, stories, and engagement data on Firebase can be fully deleted by contacting us at the
+                        address below.</span>
+                </div>
+            </section>
+
+            <section id="sharing">
+                <div class="section-header">
+                    <div class="section-num">05</div>
+                    <h2>Sharing of Information</h2>
+                </div>
+                <p>Manjari does not sell, rent, or trade your personal information. We share limited data only with
+                    trusted third-party service providers required to operate the platform:</p>
+                <ul>
+                    <li><strong>Firebase Firestore</strong> — secure cloud storage for account data, stories, comments,
+                        and engagement (Google LLC)</li>
+                    <li><strong>Firebase Authentication</strong> — secure user login and account management (Google LLC)
+                    </li>
+                    <li><strong>Firebase Crashlytics</strong> — anonymous crash and error reporting (Google LLC)</li>
+                    <li><strong>Firebase Storage</strong> — storage for user-uploaded profile images and story media
+                        (Google LLC)</li>
+                    <li><strong>Google Play Services</strong> — app distribution and update delivery</li>
+                </ul>
+                <p><strong>Public content:</strong> Stories, comments, and profile display names that you publish on
+                    Manjari are visible to other users of the platform by default. Please be mindful of what you share
+                    publicly.</p>
+                <p>We may disclose information if required by applicable law, court order, or governmental authority, or
+                    to protect the safety and security of our users.</p>
+            </section>
+
+            <section id="permissions">
+                <div class="section-header">
+                    <div class="section-num">06</div>
+                    <h2>App Permissions</h2>
+                </div>
+                <p>Manjari requests only the permissions necessary to provide its core functionality:</p>
+                <table class="perm-table">
+                    <thead>
+                        <tr>
+                            <th>Permission</th>
+                            <th>Purpose</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="perm-name">POST_NOTIFICATIONS</span></td>
+                            <td>To notify you of new comments, likes, and replies on your stories</td>
+                        </tr>
+                        <tr>
+                            <td><span class="perm-name">INTERNET</span></td>
+                            <td>To load stories, sync your content, and connect to Firebase</td>
+                        </tr>
+                        <tr>
+                            <td><span class="perm-name">READ_MEDIA_IMAGES</span></td>
+                            <td>To allow you to upload a profile photo from your device gallery</td>
+                        </tr>
+                        <tr>
+                            <td><span class="perm-name">RECEIVE_BOOT_COMPLETED</span></td>
+                            <td>To restore notification preferences after device restart</td>
+                        </tr>
+                        <tr>
+                            <td><span class="perm-name">VIBRATE</span></td>
+                            <td>To provide haptic feedback for in-app notifications</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>You may revoke any permission at any time via <strong>Settings → Apps → Manjari →
+                        Permissions</strong> on your Android device.</p>
+            </section>
+
+            <section id="ugc">
+                <div class="section-header">
+                    <div class="section-num">07</div>
+                    <h2>User-Generated Content</h2>
+                </div>
+                <p>Manjari is a community storytelling platform. When you post a story, write a comment, or interact
+                    publicly on the platform, that content may be visible to all users. Please consider the following:
+                </p>
+                <ul>
+                    <li>Stories you publish are public by default and visible to all readers on the platform</li>
+                    <li>Comments you post on stories are visible to the story author and other readers</li>
+                    <li>Your display name and profile photo are associated with your public content</li>
+                    <li>Content shared outside the app via the Share feature may reach audiences beyond Manjari</li>
+                </ul>
+                <div class="info-box rose">
+                    <span class="info-box-icon">📖</span>
+                    <span>You are responsible for the content you publish. Do not share content that violates others'
+                        privacy, infringes copyright, or contains harmful, abusive, or illegal material. We reserve the
+                        right to remove content that violates our community guidelines.</span>
+                </div>
+                <p>You can delete your own stories and comments at any time from within the app. Deleted content is
+                    removed from public view immediately and from our servers within a reasonable period.</p>
+            </section>
+
+            <section id="children">
+                <div class="section-header">
+                    <div class="section-num">08</div>
+                    <h2>Children's Privacy</h2>
+                </div>
+                <p>Manjari is not directed at children under the age of 13. We do not knowingly collect personal
+                    information from children under 13 years of age.</p>
+                <p>If you are a parent or guardian and believe your child has created an account or provided personal
+                    information through Manjari, please contact us immediately at the address below. We will promptly
+                    delete any such account and information from our records.</p>
+            </section>
+
+            <section id="rights">
+                <div class="section-header">
+                    <div class="section-num">09</div>
+                    <h2>Your Rights</h2>
+                </div>
+                <p>As a user of Manjari, you have the following rights with respect to your personal data:</p>
+                <ul>
+                    <li><strong>Access:</strong> View your profile information, published stories, and activity directly
+                        within the app at any time</li>
+                    <li><strong>Deletion:</strong> Delete your stories, comments, or your entire account at any time
+                        through the app settings or by contacting us</li>
+                    <li><strong>Editing:</strong> Edit or update your profile information, stories, and comments at any
+                        time through the app</li>
+                    <li><strong>Opt-out:</strong> Disable notifications at any time through Android system settings or
+                        in-app notification preferences</li>
+                    <li><strong>Portability:</strong> Request a copy of your personal data by contacting us</li>
+                    <li><strong>Inquiry:</strong> Contact us with any questions or concerns about your data and how it
+                        is handled</li>
+                </ul>
+            </section>
+
+            <section id="changes">
+                <div class="section-header">
+                    <div class="section-num">10</div>
+                    <h2>Changes to This Policy</h2>
+                </div>
+                <p>We reserve the right to update this Privacy Policy at any time. When changes are made, we will revise
+                    the "Last Updated" date at the top of this document and, where appropriate, notify users via an
+                    in-app notice.</p>
+                <p>Your continued use of Manjari following the posting of any changes constitutes your acknowledgment
+                    and acceptance of the revised Privacy Policy.</p>
+            </section>
+
+            <section id="contact">
+                <div class="section-header">
+                    <div class="section-num">11</div>
+                    <h2>Contact Us</h2>
+                </div>
+                <p>If you have any questions, concerns, or requests regarding this Privacy Policy or the handling of
+                    your data, please reach out to us:</p>
+                <div class="contact-card">
+                    <div class="contact-item">
+                        <span class="contact-label">Application</span>
+                        <span class="contact-value">Manjari (मंजरी)</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Developer</span>
+                        <span class="contact-value">NeoYaan Technology</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Email Address</span>
+                        <span class="contact-value"><a
+                                href="mailto:bksarita729@gmail.com">bksarita729@gmail.com</a></span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Location</span>
+                        <span class="contact-value">Kathmandu, Nepal</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Response Time</span>
+                        <span class="contact-value">Within 5 business days</span>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <footer class="page-footer">
+        <div class="footer-inner">
+            <span class="footer-blossom">✿ ✾ ❀</span>
+            <p><strong>Manjari (मंजरी)</strong> &nbsp;·&nbsp; Privacy Policy &nbsp;·&nbsp; Version 1.0 &nbsp;·&nbsp;
+                Effective June 5, 2026</p>
+            <p style="margin-top:0.5rem;">© 2026 NeoYaan Technology. All rights reserved. &nbsp;·&nbsp; Kathmandu, Nepal
+            </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
